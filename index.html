@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fitness Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🏋️ Fitness Tracker</h1>
+    <p>Track your workouts & health stats</p>
+</header>
+
+
+<section class="workout-form">
+    <h2>Add Workout</h2>
+    <input type="text" id="workoutName" placeholder="Workout Name">
+    <input type="number" id="duration" placeholder="Duration (mins)">
+    <button onclick="addWorkout()">Add Workout</button>
+</section>
+
+
+<section class="dashboard">
+    <div class="card">
+        <h3>🔥 Calories Burned</h3>
+        <p id="calories">420</p>
+        <input type="number" id="caloriesInput" placeholder="Add calories">
+        <button onclick="updateCalories()">Update</button>
+    </div>
+
+    <div class="card">
+        <h3>🚶 Steps</h3>
+        <p id="steps">6530</p>
+        <input type="number" id="stepsInput" placeholder="Add steps">
+        <button onclick="updateSteps()">Update</button>
+    </div>
+
+    <div class="card">
+        <h3>💧 Water Intake (L)</h3>
+        <p id="water">2.1</p>
+        <input type="number" step="0.1" id="waterInput" placeholder="Add water">
+        <button onclick="updateWater()">Update</button>
+    </div>
+
+    <div class="card">
+        <h3>💪 Workouts</h3>
+        <p id="workouts">3</p>
+        <input type="number" id="workoutInput" placeholder="Add workout">
+        <button onclick="updateWorkouts()">Update</button>
+    </div>
+</section>
+<section class="workout-list">
+    <h2>Workout History</h2>
+    <ul id="workoutList"></ul>
+</section>
+
+
+<script src="script.js"></script>
+</body>
+</html>
